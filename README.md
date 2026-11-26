@@ -53,6 +53,9 @@ Every skill passes the ball to the next one — from locking down the network to
 **🚀 Code** &nbsp;
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white"/>
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
@@ -68,10 +71,36 @@ Every skill passes the ball to the next one — from locking down the network to
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🚗 Automated Parking Gate</h3>
-      <code>Raspberry Pi</code> <code>Python</code> <code>Flask</code>
+      <h3>📚 <a href="https://github.com/mohammedmafhoum/tinytales-ai">TinyTales</a></h3>
+      <code>FastAPI</code> <code>AWS Bedrock</code> <code>AWS Polly</code> <code>MongoDB Atlas</code>
       <br/><br/>
-      Flask web interface driving a servo-motor gate, with <b>2 ultrasonic sensors</b> detecting cars in and out. Multithreading and locks keep shared data consistent in a client-server design.
+      A child picks pictures and a team of <b>AI agents</b> writes a story from them, generates a cover image mixing the chosen pictures, translates it and reads it aloud. Story length adapts to the child's age; stories can be saved, reread and edited.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔋 <a href="https://github.com/mohammedmafhoum/vehicle-cost-predictor-ai">Vehicle Cost Predictor</a></h3>
+      <code>Python</code> <code>Neural network</code> <code>Keras</code>
+      <br/><br/>
+      Enter a car's <b>make, year and km</b>: a trained neural network estimates consumption, monthly cost, insurance and <b>winter vs summer</b> use in Canada for gas, hybrid and electric vehicles.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🛑 <a href="https://github.com/mohammedmafhoum/ros2-autonomous-vehicle">ROS2 Autonomous Vehicle</a></h3>
+      <code>ROS2</code> <code>Python</code> <code>Computer vision</code>
+      <br/><br/>
+      A camera-equipped vehicle that <b>stops at stop signs</b>. Built as ROS2 publish/subscribe nodes: camera, stop, traffic light and pedestrian detection, decision and motor control.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🚗 <a href="https://github.com/mohammedmafhoum/iot-parking-barrier">Automated Parking Gate</a></h3>
+      <code>Raspberry Pi</code> <code>Python</code> <code>Flask</code> <code>Django</code>
+      <br/><br/>
+      Web interface driving a servo-motor gate, with <b>2 ultrasonic sensors</b> counting cars in and out. Multithreading and locks keep shared data consistent in a client-server design.
+    </td>
+    <td width="33%" valign="top">
+      <h3>📡 <a href="https://github.com/mohammedmafhoum/lora-smoke-humidity-monitor">LoRa Smoke & Humidity Monitor</a></h3>
+      <code>Raspberry Pi</code> <code>LoRa</code> <code>Python</code>
+      <br/><br/>
+      Detects <b>smoke</b> and measures <b>humidity</b> in a room, then sends the readings and alerts over long-range, low-power <b>LoRa</b> radio, with no Wi-Fi needed.
     </td>
     <td width="33%" valign="top">
       <h3>🔐 Network Security Lab</h3>
@@ -79,14 +108,10 @@ Every skill passes the ball to the next one — from locking down the network to
       <br/><br/>
       pfSense firewall with a <b>DMZ</b> separating public services from the internal network, plus an authorized penetration test on an isolated VM with a full remediation report.
     </td>
-    <td width="33%" valign="top">
-      <h3>☁️ Azure Cloud Deployment</h3>
-      <code>Azure CLI</code> <code>Cloud Shell</code> <code>Bash</code>
-      <br/><br/>
-      Deployed, configured and tore down <b>virtual machines, storage accounts and Key Vaults</b> entirely from the command line.
-    </td>
   </tr>
 </table>
+
+**☁️ Also on the bench:** Azure cloud deployment, where I deployed, configured and tore down **virtual machines, storage accounts and Key Vaults** entirely from the command line (Azure CLI, Cloud Shell, Bash).
 
 ---
 
