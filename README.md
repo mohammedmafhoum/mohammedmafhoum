@@ -78,7 +78,7 @@ Every skill passes the ball to the next one — from locking down the network to
     </td>
     <td width="33%" valign="top">
       <h3>🔋 <a href="https://github.com/mohammedmafhoum/vehicle-cost-predictor-ai">Vehicle Cost Predictor</a></h3>
-      <code>Python</code> <code>Neural network</code> <code>Keras</code>
+      <code>Python</code> <code>Neural network</code> <code>CNN</code>
       <br/><br/>
       Enter a car's <b>make, year and km</b>: a trained neural network estimates consumption, monthly cost, insurance and <b>winter vs summer</b> use in Canada for gas, hybrid and electric vehicles.
     </td>
