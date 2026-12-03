@@ -16,6 +16,15 @@ jobs:
     timeout-minutes: 20
 
     steps:
+      # Pac-Man runs first: the snake step runs in Docker as root and
+      # would create dist/ with permissions the Pac-Man step can't write to.
+      - name: Generate Pac-Man
+        continue-on-error: true
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: "pacman"
+
       - name: Generate snake
         uses: Platane/snk@v3
         with:
@@ -23,12 +32,6 @@ jobs:
           outputs: |
             dist/snake.svg?palette=github-light&color_snake=#b3261e
             dist/snake-dark.svg?palette=github-dark&color_snake=#ffd76a
-
-      - name: Generate Pac-Man
-        uses: abozanona/pacman-contribution-graph@main
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          games: "pacman"
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
