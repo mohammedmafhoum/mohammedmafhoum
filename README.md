@@ -21,7 +21,7 @@
   <img src="./assets/terminal.svg" width="57%" alt="Captain's log terminal: education, career, languages and availability"/>
 </p>
 
----
+<p align="center"><img src="./assets/sea-1.svg" width="100%" alt="Animated sea: a pirate ship sails past under seagulls"/></p>
 
 ## 🗺️ The Grand Line of skills
 
@@ -66,7 +66,7 @@ Every island on the chart is a skill set I've sailed through — from my home po
 
 </div>
 
----
+<p align="center"><img src="./assets/sea-2.svg" width="100%" alt="Animated sea: barrels and a message in a bottle float on the waves"/></p>
 
 ## 🏴‍☠️ Every role on the ship
 
@@ -79,7 +79,7 @@ Every island on the chart is a skill set I've sailed through — from my home po
 | 🍖 **Cook** | Code | Python, Flask, FastAPI, Django, SQL & MongoDB |
 | 🏴‍☠️ **Captain** | Leadership | Ran a business A to Z — clients, contracts, suppliers, delivery |
 
----
+<p align="center"><img src="./assets/sea-3.svg" width="100%" alt="Animated sea: an island drifts by as a whale tail rises"/></p>
 
 ## 🏝️ Islands conquered
 
@@ -128,7 +128,7 @@ Every island on the chart is a skill set I've sailed through — from my home po
 
 **🔐 Also in the logbook:** a **pfSense network security lab** (DMZ, authorized pentest on an isolated VM, full remediation report), and Azure cloud deployment, where I deployed, configured and tore down **virtual machines, storage accounts and Key Vaults** entirely from the command line (Azure CLI, Cloud Shell, Bash).
 
----
+<p align="center"><img src="./assets/sea-4.svg" width="100%" alt="Animated sea: two ships pass each other on the waves"/></p>
 
 ## 📜 Bounty board
 
@@ -155,7 +155,7 @@ Every island on the chart is a skill set I've sailed through — from my home po
   </picture>
 </p>
 
----
+<p align="center"><img src="./assets/sea-1.svg" width="100%" alt="Animated sea: a pirate ship sails past under seagulls"/></p>
 
 ## 🧭 Log pose 2026–27
 
@@ -164,7 +164,7 @@ Every island on the chart is a skill set I've sailed through — from my home po
 - [ ] Publish my lab projects here, one repo at a time
 - [ ] Join a crew: a **full-time role** in IT support or development — *your team?* 👀
 
----
+<p align="center"><img src="./assets/sea-2.svg" width="100%" alt="Animated sea: barrels and a message in a bottle float on the waves"/></p>
 
 <details>
 <summary><b>⚔️ Beyond the code</b> — click to open the captain's log</summary>
@@ -180,7 +180,7 @@ Every island on the chart is a skill set I've sailed through — from my home po
 
 </details>
 
----
+<p align="center"><img src="./assets/sea-3.svg" width="100%" alt="Animated sea: an island drifts by as a whale tail rises"/></p>
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="A ship sails into the sunset — the adventure continues, let's set sail together"/>
