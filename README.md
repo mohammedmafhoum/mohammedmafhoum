@@ -1,20 +1,22 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Mohammed Mafhoum — Software Engineering Co-op at the University of Ottawa"/>
+<img src="./assets/banner.svg" width="100%" alt="Mohammed Mafhoum — IT support and software developer"/>
+
+<a href="https://github.com/mohammedmafhoum"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FFD76A&center=true&vCenter=true&width=720&lines=Setting+sail+for+the+Grand+Line+of+code+%E2%9A%93;Leveling+up+my+Nen%3A+Python+%C2%B7+C%2B%2B+%C2%B7+IoT;Beyond+the+walls%3A+building+what%27s+next;IT+Support+%E2%96%B8+Networks+%E2%96%B8+Cloud+%E2%96%B8+Python" alt="Typing animation: Setting sail for the Grand Line of code; Leveling up my Nen: Python, C++, IoT; Beyond the walls: building what's next"/></a>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/mohammed-mafhoum-81936520b/"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:mohammed.mafhoum93@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-2EA043?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Ottawa_|_Gatineau-Canada-1F6FEB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-<img src="https://img.shields.io/badge/Status-Open_to_Co--op_%26_Internships-F78166?style=for-the-badge" alt="Open to co-op and internships"/>
+<img src="https://img.shields.io/badge/Status-Open_to_work_(full--time)-B3261E?style=for-the-badge" alt="Open to full-time work"/>
 
 </div>
 
 <br/>
 
 <p align="center">
-  <img src="./assets/card.svg" width="36%" alt="Player card: DEV, Co-op 2026, networks, security, cloud, Linux, Python and support"/>
+  <img src="./assets/card.svg" width="36%" alt="Player card: DEV, open to work 2026, networks, security, cloud, Linux, Python and support"/>
   &nbsp;
   <img src="./assets/terminal.svg" width="57%" alt="Scouting report: education, career, languages and availability"/>
 </p>
@@ -66,7 +68,7 @@ Every skill passes the ball to the next one — from locking down the network to
 
 ---
 
-## 🏆 Highlight reel
+## 🗺️ The Grand Line — highlight reel
 
 <table>
   <tr>
@@ -103,24 +105,73 @@ Every skill passes the ball to the next one — from locking down the network to
       Detects <b>smoke</b> and measures <b>humidity</b> in a room, then sends the readings and alerts over long-range, low-power <b>LoRa</b> radio, with no Wi-Fi needed.
     </td>
     <td width="33%" valign="top">
-      <h3>🔐 Network Security Lab</h3>
-      <code>pfSense</code> <code>Kali</code> <code>Nmap</code> <code>Metasploit</code>
+      <h3>🔥 <a href="https://github.com/mohammedmafhoum/lora-fire-detector">LoRa Fire Detector</a></h3>
+      <code>ESP32</code> <code>LoRa</code> <code>Raspberry Pi</code> <code>Python</code>
       <br/><br/>
-      pfSense firewall with a <b>DMZ</b> separating public services from the internal network, plus an authorized penetration test on an isolated VM with a full remediation report.
+      Battery sensor nodes detect a fire up to <b>1–2 km away</b> and the Pi reacts on its own: <b>siren</b> first, then an <b>extinguishing pump</b> once 2+ clues confirm it. Includes a hardware-free simulator and 15 unit tests.
     </td>
   </tr>
 </table>
 
-**☁️ Also on the bench:** Azure cloud deployment, where I deployed, configured and tore down **virtual machines, storage accounts and Key Vaults** entirely from the command line (Azure CLI, Cloud Shell, Bash).
+**🔐 Also on the bench:** a **pfSense network security lab** (DMZ, authorized pentest on an isolated VM, full remediation report), and Azure cloud deployment, where I deployed, configured and tore down **virtual machines, storage accounts and Key Vaults** entirely from the command line (Azure CLI, Cloud Shell, Bash).
+
+---
+
+## 📜 Bounty board
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohammedmafhoum&show_icons=true&hide_border=true&bg_color=0b1d3a&title_color=ffd76a&icon_color=e85d4f&text_color=e6edf3&ring_color=ffd76a" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedmafhoum&layout=compact&hide_border=true&bg_color=0b1d3a&title_color=ffd76a&text_color=e6edf3" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mohammedmafhoum&hide_border=true&background=0B1D3A&ring=FFD76A&fire=E85D4F&currStreakLabel=FFD76A&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Contribution streak"/>
+</p>
+<p align="center">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedmafhoum&bg_color=0b1d3a&color=e6edf3&line=ffd76a&point=e85d4f&area=true&area_color=ffd76a&hide_border=true&radius=8" alt="Contribution activity graph"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mohammedmafhoum&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub trophies"/>
+</p>
+
+### 🐍 Contribution hunt
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammedmafhoum/mohammedmafhoum/output/snake-dark.svg"/>
+    <img width="96%" src="https://raw.githubusercontent.com/mohammedmafhoum/mohammedmafhoum/output/snake.svg" alt="Snake eating my contribution graph"/>
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammedmafhoum/mohammedmafhoum/output/pacman-contribution-graph-dark.svg"/>
+    <img width="96%" src="https://raw.githubusercontent.com/mohammedmafhoum/mohammedmafhoum/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contribution graph"/>
+  </picture>
+</p>
 
 ---
 
 ## 📋 Season objectives 2026–27
 
 - [x] Graduate with **Distinction** — Collège La Cité
-- [x] Kick off **Software Engineering (Co-op)** at uOttawa
+- [x] Start a **B.Sc. in Computer Science** — Université Laval (online)
 - [ ] Publish my lab projects here, one repo at a time
-- [ ] Sign my first **co-op placement** — *your team?* 👀
+- [ ] Land a **full-time role** in IT support or development — *your team?* 👀
+
+---
+
+<details>
+<summary><b>⚔️ Beyond the code</b> — click to open the captain's log</summary>
+<br/>
+<p align="center">
+  <img src="./assets/bounty.svg" width="96%" alt="Wanted poster: Mafhoum, alive and coding. Off duty: One Piece, Hunter x Hunter, Attack on Titan, League of Legends and soccer"/>
+</p>
+
+- 🏴‍☠️ **Anime / manga:** One Piece · Hunter x Hunter · Attack on Titan
+- 🧬 **Dev Nen type:** Enhancer — I make whatever I touch stronger: backend, IoT, support
+- 🎮 **League of Legends:** team comp first, ego last — *GG WP, win or learn*
+- ⚽ **Soccer:** pass first, score together — on the pitch and in the repo
+
+</details>
 
 ---
 
