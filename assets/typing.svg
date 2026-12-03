@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="50" viewBox="0 0 760 50" role="img" aria-label="Setting sail for the Grand Line of code / Leveling up my Nen: Python · C++ · IoT / Beyond the walls: building what&#x27;s next / IT Support ▸ Networks ▸ Cloud ▸ Python">
+  <style>text { font-family: 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 22px; font-weight: 600; fill: #ffd76a; }</style>
+  <clipPath id="c0"><rect x="122.6" y="0" width="0" height="50">
+    <animate attributeName="width" values="0;514.8;514.8;0;0" keyTimes="0;0.1000;0.1875;0.2188;1" dur="16.0s" begin="0.0s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="122.6" y="33" clip-path="url(#c0)">Setting sail for the Grand Line of code</text>
+  <rect x="122.6" y="12" width="3" height="27" fill="#ffd76a" opacity="0">
+    <animate attributeName="x" values="122.6;639.4;639.4;122.6;122.6" keyTimes="0;0.1000;0.1875;0.2188;1" dur="16.0s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;1;0;0" keyTimes="0;0.1000;0.1437;0.1875;0.2188;1" dur="16.0s" begin="0.0s" repeatCount="indefinite"/>
+  </rect>
+  <clipPath id="c1"><rect x="129.2" y="0" width="0" height="50">
+    <animate attributeName="width" values="0;501.6;501.6;0;0" keyTimes="0;0.1000;0.1875;0.2188;1" dur="16.0s" begin="4.0s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="129.2" y="33" clip-path="url(#c1)">Leveling up my Nen: Python · C++ · IoT</text>
+  <rect x="129.2" y="12" width="3" height="27" fill="#ffd76a" opacity="0">
+    <animate attributeName="x" values="129.2;632.8;632.8;129.2;129.2" keyTimes="0;0.1000;0.1875;0.2188;1" dur="16.0s" begin="4.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;1;0;0" keyTimes="0;0.1000;0.1437;0.1875;0.2188;1" dur="16.0s" begin="4.0s" repeatCount="indefinite"/>
+  </rect>
+  <clipPath id="c2"><rect x="129.2" y="0" width="0" height="50">
+    <animate attributeName="width" values="0;501.6;501.6;0;0" keyTimes="0;0.1000;0.1875;0.2188;1" dur="16.0s" begin="8.0s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="129.2" y="33" clip-path="url(#c2)">Beyond the walls: building what&#x27;s next</text>
+  <rect x="129.2" y="12" width="3" height="27" fill="#ffd76a" opacity="0">
+    <animate attributeName="x" values="129.2;632.8;632.8;129.2;129.2" keyTimes="0;0.1000;0.1875;0.2188;1" dur="16.0s" begin="8.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;1;0;0" keyTimes="0;0.1000;0.1437;0.1875;0.2188;1" dur="16.0s" begin="8.0s" repeatCount="indefinite"/>
+  </rect>
+  <clipPath id="c3"><rect x="129.2" y="0" width="0" height="50">
+    <animate attributeName="width" values="0;501.6;501.6;0;0" keyTimes="0;0.1000;0.1875;0.2188;1" dur="16.0s" begin="12.0s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="129.2" y="33" clip-path="url(#c3)">IT Support ▸ Networks ▸ Cloud ▸ Python</text>
+  <rect x="129.2" y="12" width="3" height="27" fill="#ffd76a" opacity="0">
+    <animate attributeName="x" values="129.2;632.8;632.8;129.2;129.2" keyTimes="0;0.1000;0.1875;0.2188;1" dur="16.0s" begin="12.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;1;0;0" keyTimes="0;0.1000;0.1437;0.1875;0.2188;1" dur="16.0s" begin="12.0s" repeatCount="indefinite"/>
+  </rect>
+</svg>

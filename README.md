@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Mohammed Mafhoum — IT support and software developer"/>
 
-<a href="https://github.com/mohammedmafhoum"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FFD76A&center=true&vCenter=true&width=720&lines=Setting+sail+for+the+Grand+Line+of+code+%E2%9A%93;Leveling+up+my+Nen%3A+Python+%C2%B7+C%2B%2B+%C2%B7+IoT;Beyond+the+walls%3A+building+what%27s+next;IT+Support+%E2%96%B8+Networks+%E2%96%B8+Cloud+%E2%96%B8+Python" alt="Typing animation: Setting sail for the Grand Line of code; Leveling up my Nen: Python, C++, IoT; Beyond the walls: building what's next"/></a>
+<a href="https://github.com/mohammedmafhoum"><img src="./assets/typing.svg" width="760" alt="Typing animation: Setting sail for the Grand Line of code; Leveling up my Nen: Python, C++, IoT; Beyond the walls: building what's next"/></a>
 
 <br/>
 
@@ -120,17 +120,11 @@ Every skill passes the ball to the next one — from locking down the network to
 ## 📜 Bounty board
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohammedmafhoum&show_icons=true&hide_border=true&bg_color=0b1d3a&title_color=ffd76a&icon_color=e85d4f&text_color=e6edf3&ring_color=ffd76a" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedmafhoum&layout=compact&hide_border=true&bg_color=0b1d3a&title_color=ffd76a&text_color=e6edf3" alt="Top languages"/>
+  <img src="https://raw.githubusercontent.com/mohammedmafhoum/mohammedmafhoum/output/stats.svg" width="58%" alt="GitHub stats: contributions, commits, repos, stars and streaks"/>
+  <img src="https://raw.githubusercontent.com/mohammedmafhoum/mohammedmafhoum/output/languages.svg" width="40%" alt="Top languages"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mohammedmafhoum&hide_border=true&background=0B1D3A&ring=FFD76A&fire=E85D4F&currStreakLabel=FFD76A&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Contribution streak"/>
-</p>
-<p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedmafhoum&bg_color=0b1d3a&color=e6edf3&line=ffd76a&point=e85d4f&area=true&area_color=ffd76a&hide_border=true&radius=8" alt="Contribution activity graph"/>
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mohammedmafhoum&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub trophies"/>
+  <img src="https://raw.githubusercontent.com/mohammedmafhoum/mohammedmafhoum/output/activity.svg" width="98%" alt="Contribution activity over the last 31 days"/>
 </p>
 
 ### 🐍 Contribution hunt

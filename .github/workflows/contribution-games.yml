@@ -16,6 +16,13 @@ jobs:
     timeout-minutes: 20
 
     steps:
+      - uses: actions/checkout@v4
+
+      - name: Build stat cards
+        run: python3 .github/scripts/build_cards.py ${{ github.repository_owner }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       # Pac-Man runs first: the snake step runs in Docker as root and
       # would create dist/ with permissions the Pac-Man step can't write to.
       - name: Generate Pac-Man
