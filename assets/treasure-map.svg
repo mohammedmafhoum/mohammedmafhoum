@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Treasure map of skills: a ship sails from Security Reef to Network Archipelago, Cloud Island, IoT Isle and Code Island, ending at the treasure: a full-time role">
+  <defs>
+    <radialGradient id="parch" cx=".5" cy=".5" r=".75"><stop offset="0" stop-color="#f3e2b6"/><stop offset=".75" stop-color="#e2c88c"/><stop offset="1" stop-color="#a67c3a"/></radialGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50,0 V50 H0" fill="none" stroke="#8a6a2f" stroke-opacity=".15"/></pattern>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .pop { opacity: 0; animation: pop 14s ease-out infinite; }
+      @keyframes pop { 0% { opacity: 0; } 4%,92% { opacity: 1; } 100% { opacity: 0; } }
+      .spin { transform-origin: 900px 470px; animation: spin 20s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .x { animation: pulse 1.6s ease-in-out infinite; transform-origin: 940px 90px; }
+      @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.25); } }
+    </style>
+  </defs>
+  <rect width="1000" height="560" rx="10" fill="url(#parch)"/>
+  <rect width="1000" height="560" rx="10" fill="url(#grid)"/>
+  <rect x="10" y="10" width="980" height="540" rx="6" fill="none" stroke="#5a3a14" stroke-width="2" stroke-dasharray="10 5"/>
+
+  <text x="40" y="50" class="serif" font-size="26" font-weight="900" fill="#3b2410" letter-spacing="2">THE GRAND LINE OF SKILLS</text>
+  <text x="40" y="72" class="mono" font-size="12" fill="#5a3a14">a navigator's chart — every island is a skill set I've sailed through</text>
+
+  <!-- route -->
+  <path d="M60,300 C100,220 110,170 150,150 S300,330 400,380 S520,200 560,150 S700,330 760,390 S860,260 850,160 S900,60 940,90" fill="none" stroke="#b3261e" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity=".8"/>
+
+  <path d="M88,158 C92,124 130,114 156,122 C190,110 216,136 210,160 C206,184 162,190 136,184 C104,188 84,178 88,158 Z" fill="none" stroke="#5c8fc7" stroke-opacity=".45" stroke-width="7"/><path d="M88,158 C92,124 130,114 156,122 C190,110 216,136 210,160 C206,184 162,190 136,184 C104,188 84,178 88,158 Z" fill="#d9bf7f" stroke="#8a6a2f" stroke-width="2"/><path d="M140,156 q2,-22 0,-30 m0,0 c-8,-6 -18,-4 -22,2 m22,-2 c6,-8 16,-8 22,-2 m-22,2 c-2,-8 2,-14 8,-16" stroke="#3b5a1e" stroke-width="3" fill="none" stroke-linecap="round"/><g><rect x="172" y="124" width="2.5" height="26" fill="#3b2410"/><path d="M174.5,124 l16,4 l-16,4 Z" fill="#b3261e"><animate attributeName="d" values="M174.5,124 l16,4 l-16,4 Z;M174.5,124 l14,6 l-14,2 Z;M174.5,124 l16,4 l-16,4 Z" dur="1.4s" repeatCount="indefinite"/></path></g><g class="pop" style="animation-delay:1.0s"><rect x="36" y="194" width="228" height="48" rx="6" fill="#fff6e0" fill-opacity=".9" stroke="#b3261e" stroke-width="2"/><text x="150" y="212" text-anchor="middle" class="serif" font-size="13" font-weight="900" fill="#b3261e" letter-spacing="1">SECURITY REEF</text><text x="150" y="231" text-anchor="middle" class="mono" font-size="10.5" fill="#3b2410">pfSense · Kali · Nmap · Metasploit</text></g><path d="M338,388 C342,354 380,344 406,352 C440,340 466,366 460,390 C456,414 412,420 386,414 C354,418 334,408 338,388 Z" fill="none" stroke="#5c8fc7" stroke-opacity=".45" stroke-width="7"/><path d="M338,388 C342,354 380,344 406,352 C440,340 466,366 460,390 C456,414 412,420 386,414 C354,418 334,408 338,388 Z" fill="#d9bf7f" stroke="#8a6a2f" stroke-width="2"/><path d="M390,386 q2,-22 0,-30 m0,0 c-8,-6 -18,-4 -22,2 m22,-2 c6,-8 16,-8 22,-2 m-22,2 c-2,-8 2,-14 8,-16" stroke="#3b5a1e" stroke-width="3" fill="none" stroke-linecap="round"/><g><rect x="422" y="354" width="2.5" height="26" fill="#3b2410"/><path d="M424.5,354 l16,4 l-16,4 Z" fill="#245099"><animate attributeName="d" values="M424.5,354 l16,4 l-16,4 Z;M424.5,354 l14,6 l-14,2 Z;M424.5,354 l16,4 l-16,4 Z" dur="1.4s" repeatCount="indefinite"/></path></g><g class="pop" style="animation-delay:2.1s"><rect x="286" y="300" width="228" height="48" rx="6" fill="#fff6e0" fill-opacity=".9" stroke="#245099" stroke-width="2"/><text x="400" y="318" text-anchor="middle" class="serif" font-size="13" font-weight="900" fill="#245099" letter-spacing="1">NETWORK ARCHIPELAGO</text><text x="400" y="337" text-anchor="middle" class="mono" font-size="10.5" fill="#3b2410">TCP/IP · DNS · SSH · Routing</text></g><path d="M498,158 C502,124 540,114 566,122 C600,110 626,136 620,160 C616,184 572,190 546,184 C514,188 494,178 498,158 Z" fill="none" stroke="#5c8fc7" stroke-opacity=".45" stroke-width="7"/><path d="M498,158 C502,124 540,114 566,122 C600,110 626,136 620,160 C616,184 572,190 546,184 C514,188 494,178 498,158 Z" fill="#d9bf7f" stroke="#8a6a2f" stroke-width="2"/><path d="M550,156 q2,-22 0,-30 m0,0 c-8,-6 -18,-4 -22,2 m22,-2 c6,-8 16,-8 22,-2 m-22,2 c-2,-8 2,-14 8,-16" stroke="#3b5a1e" stroke-width="3" fill="none" stroke-linecap="round"/><g><rect x="582" y="124" width="2.5" height="26" fill="#3b2410"/><path d="M584.5,124 l16,4 l-16,4 Z" fill="#3a7d44"><animate attributeName="d" values="M584.5,124 l16,4 l-16,4 Z;M584.5,124 l14,6 l-14,2 Z;M584.5,124 l16,4 l-16,4 Z" dur="1.4s" repeatCount="indefinite"/></path></g><g class="pop" style="animation-delay:3.2s"><rect x="446" y="194" width="228" height="48" rx="6" fill="#fff6e0" fill-opacity=".9" stroke="#3a7d44" stroke-width="2"/><text x="560" y="212" text-anchor="middle" class="serif" font-size="13" font-weight="900" fill="#3a7d44" letter-spacing="1">CLOUD ISLAND</text><text x="560" y="231" text-anchor="middle" class="mono" font-size="10.5" fill="#3b2410">Azure · AWS · Linux · Ubuntu</text></g><path d="M698,398 C702,364 740,354 766,362 C800,350 826,376 820,400 C816,424 772,430 746,424 C714,428 694,418 698,398 Z" fill="none" stroke="#5c8fc7" stroke-opacity=".45" stroke-width="7"/><path d="M698,398 C702,364 740,354 766,362 C800,350 826,376 820,400 C816,424 772,430 746,424 C714,428 694,418 698,398 Z" fill="#d9bf7f" stroke="#8a6a2f" stroke-width="2"/><path d="M750,396 q2,-22 0,-30 m0,0 c-8,-6 -18,-4 -22,2 m22,-2 c6,-8 16,-8 22,-2 m-22,2 c-2,-8 2,-14 8,-16" stroke="#3b5a1e" stroke-width="3" fill="none" stroke-linecap="round"/><g><rect x="782" y="364" width="2.5" height="26" fill="#3b2410"/><path d="M784.5,364 l16,4 l-16,4 Z" fill="#8a5a1a"><animate attributeName="d" values="M784.5,364 l16,4 l-16,4 Z;M784.5,364 l14,6 l-14,2 Z;M784.5,364 l16,4 l-16,4 Z" dur="1.4s" repeatCount="indefinite"/></path></g><g class="pop" style="animation-delay:4.3s"><rect x="646" y="310" width="228" height="48" rx="6" fill="#fff6e0" fill-opacity=".9" stroke="#8a5a1a" stroke-width="2"/><text x="760" y="328" text-anchor="middle" class="serif" font-size="13" font-weight="900" fill="#8a5a1a" letter-spacing="1">IoT ISLE</text><text x="760" y="347" text-anchor="middle" class="mono" font-size="10.5" fill="#3b2410">ESP32 · LoRa · Raspberry Pi · ROS2</text></g><path d="M788,168 C792,134 830,124 856,132 C890,120 916,146 910,170 C906,194 862,200 836,194 C804,198 784,188 788,168 Z" fill="none" stroke="#5c8fc7" stroke-opacity=".45" stroke-width="7"/><path d="M788,168 C792,134 830,124 856,132 C890,120 916,146 910,170 C906,194 862,200 836,194 C804,198 784,188 788,168 Z" fill="#d9bf7f" stroke="#8a6a2f" stroke-width="2"/><path d="M840,166 q2,-22 0,-30 m0,0 c-8,-6 -18,-4 -22,2 m22,-2 c6,-8 16,-8 22,-2 m-22,2 c-2,-8 2,-14 8,-16" stroke="#3b5a1e" stroke-width="3" fill="none" stroke-linecap="round"/><g><rect x="872" y="134" width="2.5" height="26" fill="#3b2410"/><path d="M874.5,134 l16,4 l-16,4 Z" fill="#6b3fa0"><animate attributeName="d" values="M874.5,134 l16,4 l-16,4 Z;M874.5,134 l14,6 l-14,2 Z;M874.5,134 l16,4 l-16,4 Z" dur="1.4s" repeatCount="indefinite"/></path></g><g class="pop" style="animation-delay:5.4s"><rect x="736" y="204" width="228" height="48" rx="6" fill="#fff6e0" fill-opacity=".9" stroke="#6b3fa0" stroke-width="2"/><text x="850" y="222" text-anchor="middle" class="serif" font-size="13" font-weight="900" fill="#6b3fa0" letter-spacing="1">CODE ISLAND</text><text x="850" y="241" text-anchor="middle" class="mono" font-size="10.5" fill="#3b2410">Python · Flask · FastAPI · SQL</text></g>
+
+  <!-- start port -->
+  <g><circle cx="60" cy="300" r="8" fill="#3b2410"/><text x="60" y="330" text-anchor="middle" class="serif" font-size="12" font-weight="700" fill="#3b2410">BELL · CRA</text><text x="60" y="345" text-anchor="middle" class="mono" font-size="10" fill="#5a3a14">home port</text></g>
+
+  <!-- treasure X -->
+  <g class="x">
+    <path d="M928,78 L952,102 M952,78 L928,102" stroke="#b3261e" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <rect x="852" y="16" width="136" height="48" rx="6" fill="#3b2410"/>
+  <text x="920" y="36" text-anchor="middle" class="serif" font-size="12" font-weight="900" fill="#ffd76a" letter-spacing="1">TREASURE</text>
+  <text x="920" y="54" text-anchor="middle" class="mono" font-size="11" fill="#fff6e0">a full-time role</text>
+
+  <!-- sea serpent -->
+  <g fill="none" stroke="#3b5a6e" stroke-width="5" stroke-linecap="round">
+    <path d="M250,520 q15,-20 30,0 q15,20 30,0 q15,-20 30,0">
+      <animate attributeName="d" values="M250,520 q15,-20 30,0 q15,20 30,0 q15,-20 30,0;M250,520 q15,20 30,0 q15,-20 30,0 q15,20 30,0;M250,520 q15,-20 30,0 q15,20 30,0 q15,-20 30,0" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <circle cx="345" cy="517" r="7" fill="#3b5a6e"/><circle cx="348" cy="514" r="1.6" fill="#fff6e0"/>
+  <text x="300" y="545" text-anchor="middle" class="serif" font-size="11" font-style="italic" fill="#5a3a14">here be bugs</text>
+
+  <!-- compass -->
+  <g class="spin">
+    <circle cx="900" cy="470" r="52" fill="#f3e2b6" stroke="#5a3a14" stroke-width="2"/>
+    <circle cx="900" cy="470" r="44" fill="none" stroke="#5a3a14" stroke-opacity=".4"/>
+    <path d="M900,420 L910,470 L900,520 L890,470 Z" fill="#3b2410"/>
+    <path d="M850,470 L900,460 L950,470 L900,480 Z" fill="#8a6a2f"/>
+    <path d="M900,420 L910,470 L890,470 Z" fill="#b3261e"/>
+  </g>
+  <text x="900" y="412" text-anchor="middle" class="serif" font-size="13" font-weight="900" fill="#3b2410">N</text>
+
+  <g>
+      <animateMotion dur="14s" repeatCount="indefinite" rotate="auto" path="M60,300 C100,220 110,170 150,150 S300,330 400,380 S520,200 560,150 S700,330 760,390 S860,260 850,160 S900,60 940,90"/>
+      <g transform="scale(.7) translate(-60 -46)">
+        <rect x="56" y="0" width="4" height="40" fill="#4a2c14"/>
+        <path d="M60,0 l18,3 l-1,11 l-17,-3Z" fill="#0a0a0a"/>
+        <path d="M60,14 C82,18 84,34 60,40 Z" fill="#fff6e0" stroke="#c8b48a"/>
+        <path d="M20,40 L104,40 L94,56 C76,60 48,60 30,56 Z" fill="#7a3f17"/>
+      </g>
+    </g>
+</svg>

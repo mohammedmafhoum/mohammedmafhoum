@@ -1,27 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Full time — thanks for visiting, let's connect">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="A ship sails into the sunset: the adventure continues, let's set sail together">
   <defs>
-    <pattern id="net" width="18" height="18" patternUnits="userSpaceOnUse">
-      <path d="M0,0 L18,18 M18,0 L0,18" stroke="#ffffff" stroke-opacity=".07" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0d1117" stop-opacity="0"/>
-      <stop offset="1" stop-color="#0a3d20"/>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14245a"/><stop offset=".55" stop-color="#b3483f"/><stop offset="1" stop-color="#ffb35c"/>
     </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff2c2"/><stop offset=".5" stop-color="#ffd76a"/><stop offset="1" stop-color="#ffb35c" stop-opacity="0"/></radialGradient>
+    <path id="w" d="M-1,0 L0,0 C50,-10 100,-10 150,0 S250,10 300,0 L301,0 V80 H-1 Z"/>
     <style>
       .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
       .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-      .wave { animation: wave 2.2s ease-in-out infinite; transform-origin: 600px 150px; }
-      @keyframes wave { 50% { transform: scaleY(1.06); } }
-      .bounce { animation: b 1.6s cubic-bezier(.5,0,.5,1) infinite; }
-      @keyframes b { 50% { transform: translateY(-14px); } }
     </style>
   </defs>
-  <rect width="1200" height="150" fill="url(#fade)"/>
-  <rect width="1200" height="150" fill="url(#net)"/>
-  <g class="bounce">
-    <circle cx="600" cy="38" r="12" fill="#fff" stroke="#111"/>
-    <polygon points="600,33 604.5,36.3 602.8,41.5 597.2,41.5 595.5,36.3" fill="#111"/>
+  <rect width="1200" height="220" fill="url(#dusk)"/>
+  <circle cx="600" cy="168" r="110" fill="url(#sun)">
+    <animate attributeName="r" values="104;116;104" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="600" y="58" text-anchor="middle" class="sans" font-size="26" font-weight="800" fill="#fff6e0">The adventure continues — let's set sail together.</text>
+  <text x="600" y="86" text-anchor="middle" class="mono" font-size="13" letter-spacing="4" fill="#ffd76a">TO BE CONTINUED ▸ YOUR TEAM?</text>
+
+  <!-- ship silhouette sailing toward the sun, getting smaller -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="120 176;575 178" dur="16s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="scale" values="1.2;.45" dur="16s" repeatCount="indefinite" additive="sum"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-32 0;-32 4;-32 0" dur="3s" repeatCount="indefinite"/>
+        <rect x="26" y="-46" width="3" height="46" fill="#1a0f1f"/>
+        <path d="M29,-46 l16,3 l-1,10 l-15,-3Z" fill="#1a0f1f"/>
+        <path d="M29,-30 C50,-26 52,-8 29,-2 Z" fill="#1a0f1f"/>
+        <path d="M0,0 L64,0 L56,12 C42,15 20,15 8,12 Z" fill="#1a0f1f"/>
+      </g>
+    </g>
   </g>
-  <text x="600" y="92" text-anchor="middle" class="mono" font-size="14" letter-spacing="6" fill="#7ee787">FULL TIME</text>
-  <text x="600" y="124" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#e6edf3">Thanks for visiting — let's build something together.</text>
+
+  <g transform="translate(0 176)" fill="#14245a" opacity=".9">
+    <use href="#w" x="0"/><use href="#w" x="300"/><use href="#w" x="600"/><use href="#w" x="900"/><use href="#w" x="1200"/>
+    <animateTransform attributeName="transform" type="translate" values="0 176;-300 176" dur="8s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(0 196)" fill="#0b1d3a">
+    <use href="#w" x="0"/><use href="#w" x="300"/><use href="#w" x="600"/><use href="#w" x="900"/><use href="#w" x="1200"/>
+    <animateTransform attributeName="transform" type="translate" values="-300 196;0 196" dur="6s" repeatCount="indefinite"/>
+  </g>
 </svg>

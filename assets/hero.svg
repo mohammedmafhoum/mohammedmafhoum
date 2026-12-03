@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Mohammed Mafhoum — a pirate ship sails across a moonlit sea under the title IT Support and Software Developer, open to work">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050a1c"/>
+      <stop offset=".55" stop-color="#14245a"/>
+      <stop offset=".8" stop-color="#7a3550"/>
+      <stop offset="1" stop-color="#e0774a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6a817"/>
+      <stop offset=".5" stop-color="#fff2c2"/>
+      <stop offset="1" stop-color="#e6a817"/>
+      <animate attributeName="x1" values="-1;1" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff2c2" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff2c2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3f7a"/><stop offset="1" stop-color="#0b1d3a"/></linearGradient>
+    <linearGradient id="sea2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#245099"/><stop offset="1" stop-color="#0f2a55"/></linearGradient>
+    <linearGradient id="sea3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f66b8"/><stop offset="1" stop-color="#12336a"/></linearGradient>
+    <linearGradient id="sail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff6e0"/><stop offset="1" stop-color="#e8d6ae"/></linearGradient>
+    <path id="w" d="M-1,0 L0,0 C50,-14 100,-14 150,0 S250,14 300,0 L301,0 V120 H-1 Z"/>
+    <style>
+      .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .tw { animation: tw 3s ease-in-out infinite; }
+      @keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: 1; } }
+      .rise { opacity: 0; animation: rise 1s ease-out forwards; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="440" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g fill="#fff2c2">
+    <circle class="tw" cx="80" cy="40" r="1.5"/><circle class="tw" cx="190" cy="90" r="1.2" style="animation-delay:.7s"/>
+    <circle class="tw" cx="330" cy="30" r="1.8" style="animation-delay:1.4s"/><circle class="tw" cx="470" cy="70" r="1.1" style="animation-delay:.3s"/>
+    <circle class="tw" cx="640" cy="22" r="1.4" style="animation-delay:2s"/><circle class="tw" cx="760" cy="60" r="1.6" style="animation-delay:1.1s"/>
+    <circle class="tw" cx="1100" cy="30" r="1.3" style="animation-delay:.5s"/><circle class="tw" cx="1160" cy="110" r="1.7" style="animation-delay:1.7s"/>
+    <circle class="tw" cx="40" cy="150" r="1.2" style="animation-delay:2.3s"/><circle class="tw" cx="560" cy="120" r="1" style="animation-delay:.9s"/>
+  </g>
+
+  <!-- moon -->
+  <circle cx="1010" cy="96" r="90" fill="url(#moonGlow)"/>
+  <circle cx="1010" cy="96" r="40" fill="#fff2c2"/>
+  <circle cx="996" cy="86" r="7" fill="#e8d6ae" opacity=".7"/><circle cx="1024" cy="108" r="5" fill="#e8d6ae" opacity=".7"/>
+
+  <!-- seagulls -->
+  <g fill="none" stroke="#fff2c2" stroke-width="2" stroke-linecap="round">
+    <path d="M0,0 q6,-6 12,0 q6,-6 12,0">
+      <animateMotion dur="18s" repeatCount="indefinite" path="M-40,110 C300,60 700,140 1240,80"/>
+      <animate attributeName="d" values="M0,0 q6,-6 12,0 q6,-6 12,0;M0,0 q6,3 12,0 q6,3 12,0;M0,0 q6,-6 12,0 q6,-6 12,0" dur=".8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,0 q5,-5 10,0 q5,-5 10,0">
+      <animateMotion dur="22s" begin="-7s" repeatCount="indefinite" path="M-40,150 C400,110 800,170 1240,120"/>
+      <animate attributeName="d" values="M0,0 q5,-5 10,0 q5,-5 10,0;M0,0 q5,3 10,0 q5,3 10,0;M0,0 q5,-5 10,0 q5,-5 10,0" dur=".7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- distant island -->
+  <path d="M760,318 C800,292 830,280 870,296 C900,284 930,290 960,318 Z" fill="#0e1a3d" opacity=".9"/>
+  <path d="M842,290 l4,-26 m-4,26 c-10,-14 -22,-18 -30,-14 m30,14 c6,-16 20,-20 30,-16" stroke="#0e1a3d" stroke-width="3" fill="none"/>
+
+  <!-- title -->
+  <g text-anchor="middle">
+    <text x="600" y="78" class="mono rise" font-size="14" letter-spacing="8" fill="#ffd76a" style="animation-delay:.2s">⚓ THE VOYAGE OF</text>
+    <text x="600" y="132" class="sans rise" font-size="58" font-weight="900" letter-spacing="4" fill="url(#gold)" style="animation-delay:.4s">MOHAMMED MAFHOUM</text>
+    <text x="600" y="168" class="sans rise" font-size="20" font-weight="600" fill="#e6edf3" style="animation-delay:.7s">IT Support &amp; Software Developer · B.Sc. Computer Science, Université Laval</text>
+    <text x="600" y="196" class="mono rise" font-size="15" fill="#ff9f8f" style="animation-delay:1s">▸ open to full-time roles in Ottawa-Gatineau ◂</text>
+  </g>
+
+  <!-- back sea -->
+  <g>
+    <g transform="translate(0 318)" fill="url(#sea1)">
+      <use href="#w" x="0"/><use href="#w" x="300"/><use href="#w" x="600"/><use href="#w" x="900"/><use href="#w" x="1200"/>
+      <animateTransform attributeName="transform" type="translate" values="0 318;-300 318" dur="9s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- ship -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-260 0;1260 0" dur="40s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-3 120 330;3 120 330;-3 120 330" dur="4s" repeatCount="indefinite"/>
+      <!-- masts -->
+      <rect x="86" y="190" width="5" height="136" fill="#4a2c14"/>
+      <rect x="150" y="214" width="4" height="112" fill="#4a2c14"/>
+      <!-- flag -->
+      <path fill="#0a0a0a" d="M91,190 l34,4 l-2,22 l-32,-4 Z">
+        <animate attributeName="d" dur="1.2s" repeatCount="indefinite" values="M91,190 l34,4 l-2,22 l-32,-4 Z;M91,190 l34,-2 l2,22 l-36,2 Z;M91,190 l34,4 l-2,22 l-32,-4 Z"/>
+      </path>
+      <g transform="translate(108 203)" fill="#fff6e0">
+        <circle r="5"/><rect x="-3" y="3" width="6" height="3"/>
+        <circle cx="-2" cy="-1" r="1.3" fill="#0a0a0a"/><circle cx="2" cy="-1" r="1.3" fill="#0a0a0a"/>
+      </g>
+      <!-- sails -->
+      <path fill="url(#sail)" stroke="#c8b48a" d="M93,214 C128,222 132,268 93,282 Z">
+        <animate attributeName="d" dur="3s" repeatCount="indefinite" values="M93,214 C128,222 132,268 93,282 Z;M93,214 C134,224 138,266 93,282 Z;M93,214 C128,222 132,268 93,282 Z"/>
+      </path>
+      <path fill="url(#sail)" stroke="#c8b48a" d="M93,288 C122,292 126,312 93,318 Z"/>
+      <path fill="url(#sail)" stroke="#c8b48a" d="M156,232 C184,240 186,280 156,292 Z">
+        <animate attributeName="d" dur="3s" begin=".4s" repeatCount="indefinite" values="M156,232 C184,240 186,280 156,292 Z;M156,232 C190,242 192,278 156,292 Z;M156,232 C184,240 186,280 156,292 Z"/>
+      </path>
+      <text x="106" y="256" class="mono" font-size="13" font-weight="800" fill="#b3261e">&lt;/&gt;</text>
+      <!-- hull -->
+      <path d="M40,322 L210,322 L190,352 C150,360 90,360 58,352 Z" fill="#7a3f17" stroke="#3b1f0a" stroke-width="2"/>
+      <path d="M44,326 L206,326" stroke="#ffd76a" stroke-width="3"/>
+      <circle cx="80" cy="338" r="4" fill="#3b1f0a"/><circle cx="110" cy="340" r="4" fill="#3b1f0a"/><circle cx="140" cy="340" r="4" fill="#3b1f0a"/><circle cx="170" cy="338" r="4" fill="#3b1f0a"/>
+      <path d="M210,322 C222,316 228,306 226,298" stroke="#7a3f17" stroke-width="5" fill="none"/>
+    </g>
+  </g>
+
+  <!-- front seas -->
+  <g transform="translate(0 350)" fill="url(#sea2)">
+    <use href="#w" x="0"/><use href="#w" x="300"/><use href="#w" x="600"/><use href="#w" x="900"/><use href="#w" x="1200"/>
+    <animateTransform attributeName="transform" type="translate" values="-300 350;0 350" dur="7s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(0 388)" fill="url(#sea3)">
+    <use href="#w" x="0"/><use href="#w" x="300"/><use href="#w" x="600"/><use href="#w" x="900"/><use href="#w" x="1200"/>
+    <animateTransform attributeName="transform" type="translate" values="0 388;-300 388" dur="5s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- ticker -->
+  <rect y="414" width="1200" height="26" fill="#050a1c" opacity=".85"/>
+  <g class="mono" font-size="13" fill="#ffd76a">
+    <text y="432" textLength="1200" lengthAdjust="spacing" xml:space="preserve">⚓ DIPLOMA WITH DISTINCTION — COLLÈGE LA CITÉ   ☠   5+ YEARS FRONT-LINE SUPPORT — BELL · CRA   ☠   BILINGUAL FR / EN   ☠   NETWORKS · LINUX · CLOUD · PYTHON · IoT   ☠
+      <animate attributeName="x" values="0;-1200" dur="30s" repeatCount="indefinite"/></text>
+    <text y="432" textLength="1200" lengthAdjust="spacing" xml:space="preserve">⚓ DIPLOMA WITH DISTINCTION — COLLÈGE LA CITÉ   ☠   5+ YEARS FRONT-LINE SUPPORT — BELL · CRA   ☠   BILINGUAL FR / EN   ☠   NETWORKS · LINUX · CLOUD · PYTHON · IoT   ☠
+      <animate attributeName="x" values="1200;0" dur="30s" repeatCount="indefinite"/></text>
+  </g>
+</svg>

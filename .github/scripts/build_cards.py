@@ -106,7 +106,7 @@ def stats_card(u, current, longest):
         ("Commits (last year)", cal["totalCommitContributions"]),
         ("Public repos", u["repositories"]["totalCount"]),
         ("Stars earned", stars),
-        ("Longest streak", f"{longest} days"),
+        ("Longest streak", f"{longest} day{'' if longest == 1 else 's'}"),
     ]
     body = []
     for i, (k, v) in enumerate(rows):
