@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Logbook — contributions, last 31 days">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1d3a"/><stop offset="1" stop-color="#122a52"/></linearGradient>
+    <style>
+      text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .in { opacity: 0; animation: in .6s ease-out forwards; }
+      @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    </style>
+  </defs>
+  <rect width="900" height="260" rx="12" fill="url(#bg)" stroke="#ffd76a" stroke-opacity=".25"/>
+  <text x="24" y="38" font-size="18" font-weight="700" fill="#ffd76a">Logbook — contributions, last 31 days</text>
+  <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd76a" stop-opacity=".35"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></linearGradient></defs>
+  <line x1="50" x2="866" y1="60.0" y2="60.0" stroke="#e6edf3" stroke-opacity=".07"/><text x="40" y="64.0" font-size="11" fill="#8b949e" text-anchor="end">20</text>
+  <line x1="50" x2="866" y1="100.0" y2="100.0" stroke="#e6edf3" stroke-opacity=".07"/><text x="40" y="104.0" font-size="11" fill="#8b949e" text-anchor="end">15</text>
+  <line x1="50" x2="866" y1="140.0" y2="140.0" stroke="#e6edf3" stroke-opacity=".07"/><text x="40" y="144.0" font-size="11" fill="#8b949e" text-anchor="end">10</text>
+  <line x1="50" x2="866" y1="180.0" y2="180.0" stroke="#e6edf3" stroke-opacity=".07"/><text x="40" y="184.0" font-size="11" fill="#8b949e" text-anchor="end">5</text>
+  <line x1="50" x2="866" y1="220.0" y2="220.0" stroke="#e6edf3" stroke-opacity=".07"/><text x="40" y="224.0" font-size="11" fill="#8b949e" text-anchor="end">0</text>
+  <polygon points="50,220 50.0,220.0 77.2,172.0 104.4,220.0 131.6,220.0 158.8,220.0 186.0,220.0 213.2,220.0 240.4,220.0 267.6,220.0 294.8,220.0 322.0,220.0 349.2,220.0 376.4,220.0 403.6,220.0 430.8,220.0 458.0,60.0 485.2,220.0 512.4,220.0 539.6,220.0 566.8,220.0 594.0,220.0 621.2,156.0 648.4,220.0 675.6,220.0 702.8,220.0 730.0,220.0 757.2,220.0 784.4,220.0 811.6,220.0 838.8,220.0 866.0,220.0 866,220" fill="url(#fill)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="1s" begin="1s" fill="freeze"/></polygon>
+  <polyline points="50.0,220.0 77.2,172.0 104.4,220.0 131.6,220.0 158.8,220.0 186.0,220.0 213.2,220.0 240.4,220.0 267.6,220.0 294.8,220.0 322.0,220.0 349.2,220.0 376.4,220.0 403.6,220.0 430.8,220.0 458.0,60.0 485.2,220.0 512.4,220.0 539.6,220.0 566.8,220.0 594.0,220.0 621.2,156.0 648.4,220.0 675.6,220.0 702.8,220.0 730.0,220.0 757.2,220.0 784.4,220.0 811.6,220.0 838.8,220.0 866.0,220.0" fill="none" stroke="#ffd76a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="1227" stroke-dashoffset="1227">
+    <animate attributeName="stroke-dashoffset" from="1227" to="0" dur="1.8s" begin=".2s" fill="freeze"/>
+  </polyline>
+  <circle cx="50.0" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.60s" fill="freeze"/></circle>
+  <circle cx="77.2" cy="172.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.63s" fill="freeze"/></circle>
+  <circle cx="104.4" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.66s" fill="freeze"/></circle>
+  <circle cx="131.6" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.69s" fill="freeze"/></circle>
+  <circle cx="158.8" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.72s" fill="freeze"/></circle>
+  <circle cx="186.0" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.75s" fill="freeze"/></circle>
+  <circle cx="213.2" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.78s" fill="freeze"/></circle>
+  <circle cx="240.4" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.81s" fill="freeze"/></circle>
+  <circle cx="267.6" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.84s" fill="freeze"/></circle>
+  <circle cx="294.8" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.87s" fill="freeze"/></circle>
+  <circle cx="322.0" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.90s" fill="freeze"/></circle>
+  <circle cx="349.2" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.93s" fill="freeze"/></circle>
+  <circle cx="376.4" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.96s" fill="freeze"/></circle>
+  <circle cx="403.6" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="1.99s" fill="freeze"/></circle>
+  <circle cx="430.8" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.02s" fill="freeze"/></circle>
+  <circle cx="458.0" cy="60.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.05s" fill="freeze"/></circle>
+  <circle cx="485.2" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.08s" fill="freeze"/></circle>
+  <circle cx="512.4" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.11s" fill="freeze"/></circle>
+  <circle cx="539.6" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.14s" fill="freeze"/></circle>
+  <circle cx="566.8" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.17s" fill="freeze"/></circle>
+  <circle cx="594.0" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.20s" fill="freeze"/></circle>
+  <circle cx="621.2" cy="156.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.23s" fill="freeze"/></circle>
+  <circle cx="648.4" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.26s" fill="freeze"/></circle>
+  <circle cx="675.6" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.29s" fill="freeze"/></circle>
+  <circle cx="702.8" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.32s" fill="freeze"/></circle>
+  <circle cx="730.0" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.35s" fill="freeze"/></circle>
+  <circle cx="757.2" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.38s" fill="freeze"/></circle>
+  <circle cx="784.4" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.41s" fill="freeze"/></circle>
+  <circle cx="811.6" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.44s" fill="freeze"/></circle>
+  <circle cx="838.8" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.47s" fill="freeze"/></circle>
+  <circle cx="866.0" cy="220.0" r="0" fill="#e85d4f"><animate attributeName="r" from="0" to="3.5" dur=".3s" begin="2.50s" fill="freeze"/></circle>
+  <text x="50.0" y="246" font-size="11" fill="#8b949e" text-anchor="middle">11-11</text>
+  <text x="186.0" y="246" font-size="11" fill="#8b949e" text-anchor="middle">11-16</text>
+  <text x="322.0" y="246" font-size="11" fill="#8b949e" text-anchor="middle">11-21</text>
+  <text x="458.0" y="246" font-size="11" fill="#8b949e" text-anchor="middle">11-26</text>
+  <text x="594.0" y="246" font-size="11" fill="#8b949e" text-anchor="middle">12-01</text>
+  <text x="730.0" y="246" font-size="11" fill="#8b949e" text-anchor="middle">12-06</text>
+  <text x="866.0" y="246" font-size="11" fill="#8b949e" text-anchor="middle">12-11</text>
+</svg>

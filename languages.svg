@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="210" viewBox="0 0 350 210" role="img" aria-label="Arsenal — top languages">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1d3a"/><stop offset="1" stop-color="#122a52"/></linearGradient>
+    <style>
+      text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .in { opacity: 0; animation: in .6s ease-out forwards; }
+      @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    </style>
+  </defs>
+  <rect width="350" height="210" rx="12" fill="url(#bg)" stroke="#ffd76a" stroke-opacity=".25"/>
+  <text x="24" y="38" font-size="18" font-weight="700" fill="#ffd76a">Arsenal — top languages</text>
+  <g class="in" style="animation-delay:0.20s"><text x="24" y="75" font-size="13" fill="#e6edf3">Python</text><rect x="120" y="66" width="150" height="10" rx="5" fill="#e6edf3" fill-opacity=".08"/><rect x="120" y="66" width="0" height="10" rx="5" fill="#3572A5"><animate attributeName="width" from="0" to="119.2" dur="1s" begin="0.30s" fill="freeze"/></rect><text x="326" y="75" font-size="12" fill="#8b949e" text-anchor="end">79.5%</text></g>
+  <g class="in" style="animation-delay:0.32s"><text x="24" y="98" font-size="13" fill="#e6edf3">C++</text><rect x="120" y="89" width="150" height="10" rx="5" fill="#e6edf3" fill-opacity=".08"/><rect x="120" y="89" width="0" height="10" rx="5" fill="#f34b7d"><animate attributeName="width" from="0" to="30.8" dur="1s" begin="0.42s" fill="freeze"/></rect><text x="326" y="98" font-size="12" fill="#8b949e" text-anchor="end">20.5%</text></g>
+</svg>
