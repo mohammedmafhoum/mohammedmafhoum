@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="210" viewBox="0 0 495 210" role="img" aria-label="Bounty stats">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1d3a"/><stop offset="1" stop-color="#122a52"/></linearGradient>
+    <style>
+      text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .in { opacity: 0; animation: in .6s ease-out forwards; }
+      @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    </style>
+  </defs>
+  <rect width="495" height="210" rx="12" fill="url(#bg)" stroke="#ffd76a" stroke-opacity=".25"/>
+  <text x="24" y="38" font-size="18" font-weight="700" fill="#ffd76a">Bounty stats</text>
+  <g class="in" style="animation-delay:0.20s"><circle cx="30" cy="69" r="4" fill="#e85d4f"/><text x="44" y="74" font-size="14" fill="#e6edf3">Contributions (last year)</text><text x="300" y="74" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="end">34</text></g>
+  <g class="in" style="animation-delay:0.35s"><circle cx="30" cy="95" r="4" fill="#e85d4f"/><text x="44" y="100" font-size="14" fill="#e6edf3">Commits (last year)</text><text x="300" y="100" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="end">27</text></g>
+  <g class="in" style="animation-delay:0.50s"><circle cx="30" cy="121" r="4" fill="#e85d4f"/><text x="44" y="126" font-size="14" fill="#e6edf3">Public repos</text><text x="300" y="126" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="end">7</text></g>
+  <g class="in" style="animation-delay:0.65s"><circle cx="30" cy="147" r="4" fill="#e85d4f"/><text x="44" y="152" font-size="14" fill="#e6edf3">Stars earned</text><text x="300" y="152" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="end">0</text></g>
+  <g class="in" style="animation-delay:0.80s"><circle cx="30" cy="173" r="4" fill="#e85d4f"/><text x="44" y="178" font-size="14" fill="#e6edf3">Longest streak</text><text x="300" y="178" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="end">1 day</text></g>
+  <g transform="translate(400 112)">
+    <circle r="46" fill="none" stroke="#ffd76a" stroke-opacity=".15" stroke-width="8"/>
+    <circle r="46" fill="none" stroke="#ffd76a" stroke-width="8" stroke-linecap="round" transform="rotate(-90)" stroke-dasharray="289.0" stroke-dashoffset="289.0">
+      <animate attributeName="stroke-dashoffset" from="289.0" to="0" dur="1.4s" begin=".3s" fill="freeze"/>
+    </circle>
+    <text y="8" text-anchor="middle" font-size="28" font-weight="800" fill="#e6edf3">0</text>
+    <text y="72" text-anchor="middle" font-size="12" fill="#ffd76a" letter-spacing="1">CURRENT STREAK</text>
+  </g>
+</svg>
